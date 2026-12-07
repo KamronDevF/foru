@@ -13,7 +13,7 @@ canvas{display:block;width:100%;height:100%}#words{position:fixed;inset:0;pointe
 <canvas id="c"></canvas><canvas id="words"></canvas><div id="message"></div>
 <script>
 const cv=document.getElementById('c'),ctx=cv.getContext('2d'),wcv=document.getElementById('words'),wctx=wcv.getContext('2d'),messageEl=document.getElementById('message');
-const MESSAGE=`Помню когда-то сказала, что тебе нравятся лилии,\nно я не знал, какого цвета. Так что подумал:\nа может, синенький тоже понравится?`;
+const MESSAGE=`Помню когда-то сказала, что тебе нравятся лилии,\nно я не знал, какого цвета. Так что подумал\nможет синенький тоже понравится)"`;
 let wordParticles=[],wordStart=0,wordActive=false,wordFading=false;
 const mob=innerWidth<700,M=mob?6500:9000,NN=mob?29000:40000,BG=0xFF080305;
 let Wd,Hd,DPR,img,buf,zb,S=0,rx=0,ry=0,vyaw=.012,trx=.95,down=false,moved=0,lx=0,ly=0,R=300;
